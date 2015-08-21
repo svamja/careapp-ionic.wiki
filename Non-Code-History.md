@@ -2,10 +2,10 @@
 
 added "www/lib" to .gitignore
 
-    bower install ngCordova
+    bower install ngCordova --save
 
 
-Followed steps given below:
+Followed steps given here:
 
 [https://github.com/Wizcorp/phonegap-facebook-plugin/blob/master/platforms/browser/README.md](https://github.com/Wizcorp/phonegap-facebook-plugin/blob/master/platforms/browser/README.md)
 
@@ -18,11 +18,18 @@ Below are checked in to git
     cp -R plugins/com.phonegap.plugins.facebookconnect/platforms/browser/www/phonegap/ www/
 
 Created FB App
-Created Keyhash for Facebook App (Linux): 
+
+Created Keyhash for Facebook App (Linux):
 
     keytool -exportcert -alias androiddebugkey -keystore $HOME/.android/debug.keystore | openssl sha1 -binary | openssl base64
-password: "android"
-
+    # password: "android"
 
     TODO: Create a FB Test App for development
 
+PouchDB Installation
+
+    bower install pouchdb --save
+    bower install pouchdb-quick-search --save
+    
+    cordova plugin add org.apache.cordova.network-information
+    
