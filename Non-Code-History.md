@@ -30,6 +30,22 @@ PouchDB Installation
 
     bower install pouchdb --save
     bower install pouchdb-quick-search --save
+
+Network Info Plugin
     
     cordova plugin add org.apache.cordova.network-information
     
+Server CouchDB Users
+
+    curl -X PUT http://localhost:5984/_config/admins/admin -d '"admin"'
+    curl -X PUT http://admin:admin@localhost:5984/_users/org.couchdb.user:carrie      -H "Accept: application/json"      -H "Content-Type: application/json"      -d '{"name": "carrie", "password": "carrie", "roles": [], "type": "user"}'
+
+
+### Variables added in .env
+
+* FB_APP_ID=[Test App ID]
+* FB_APP_SECRET=[Test App Secret]
+* COUCH_APP_USER=carrie
+* COUCH_APP_PASS=carrie
+
+
