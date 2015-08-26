@@ -32,10 +32,12 @@ Plugins
 
     composer install
 
-Environment File .env
+Create .env file
+
 * see [[Non-Code-History#variables-added-in-env]]
 * Add admin user and app user names, they will be created in next step
-* run app:setup command to create empty databases and admin and app users
+
+Run Setup Command
 
     php artisan app:setup
 
