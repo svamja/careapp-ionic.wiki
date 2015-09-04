@@ -8,10 +8,18 @@ Bower Packages
 
     bower install
 
+Node Modules
+
+    npm install
+
 Cordova Plugins
 
     cordova -d plugin add https://github.com/Wizcorp/phonegap-facebook-plugin/ --variable APP_ID="[Facebook Test App ID]" --variable APP_NAME="CareApp"
     cordova plugin add org.apache.cordova.network-information
+
+Environment
+    
+    gulp setup-env --env dev
 
 Key Hash for Android App
 
@@ -19,8 +27,6 @@ Key Hash for Android App
     # password: "android"
 
 Add Key hash to Facebook Test App (TODO: How)
-
-Refer to commands given on [[Non Code History]] page too, if you run into issues.
 
 ### Laravel Setup
 
